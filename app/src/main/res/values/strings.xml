@@ -264,7 +264,7 @@
 
     <string name="about_version">Version %1$s</string>
     <string name="about_built_on">Built on the Xray core with a hardened tunnel stack.</string>
-    <string name="about_telegram">Telegram channel</string>
+    <string name="about_telegram">تلگرام: @sajadrami00</string>
     <string name="about_github">GitHub</string>
 
     <string name="routing_title">Routing</string>
