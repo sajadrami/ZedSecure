@@ -663,7 +663,7 @@
     <string name="snispoof_no_ack">The edge never acknowledged the fake packet, so every connection was reset. This network or this clean IP does not allow the spoof — try a different clean IP.</string>
     <string name="qr_scan_hint">Point the camera at a QR code</string>
     <string name="qr_scan_chunk_progress">Part %1$d of %2$d — hold still for the rest</string>
-    <string name="tile_label">ZedSecure VPN</string>
+    <string name="tile_label">یونسی ارتباط پایدار VPN</string>
     <string name="switch_server_timeout">Could not switch server — the previous connection did not stop.</string>
     <string name="engine_failed_with_reason">%1$s: %2$s</string>
     <string name="engine_failed_ssh">SSH failed to connect</string>
@@ -693,5 +693,4 @@
     <string name="widget_preview_down_rate" translatable="false">12.4 MB/s</string>
 <string name="widget_preview_up_rate" translatable="false">1.8 MB/s</string>
 <string name="about_phone">تماس: 09201380028</string>
-<string name="tile_label">یونسی ارتباط پایدار VPN</string>
 </resources>
