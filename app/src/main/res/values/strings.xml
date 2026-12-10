@@ -691,5 +691,6 @@
     <string name="widget_toggle_label">ZedSecure toggle</string>
     <string name="widget_toggle_description">One tap to connect or disconnect.</string>
     <string name="widget_preview_down_rate" translatable="false">12.4 MB/s</string>
-    <string name="widget_preview_up_rate" translatable="false">1.8 MB/s</string>
+<string name="widget_preview_up_rate" translatable="false">1.8 MB/s</string>
+<string name="about_phone">تماس: 09201380028</string>
 </resources>
